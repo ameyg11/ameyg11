@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="32" viewBox="0 0 126 32" role="img" aria-label="ReAct agents">
+  <title>ReAct agents</title>
+  <rect x=".5" y=".5" width="125" height="31" rx="7" fill="#1c252a" stroke="#354249"/>
+  <g transform="translate(9 7) scale(.75)"><g fill="none" stroke="#b0ccc0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 0 1 14-5l2 3m0-5v5h-5M20 14a8 8 0 0 1-14 5l-2-3m0 5v-5h5"/></g></g>
+  <text x="34" y="21" font-size="14" font-family="Segoe UI,Arial,sans-serif" fill="#eaf0ed">ReAct agents</text>
+</svg>

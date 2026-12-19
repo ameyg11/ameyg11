@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="32" viewBox="0 0 69 32" role="img" aria-label="ECS">
+  <title>ECS</title>
+  <rect x=".5" y=".5" width="68" height="31" rx="7" fill="#1c252a" stroke="#354249"/>
+  <g transform="translate(9 7) scale(.75)"><g fill="none" stroke="#eac38e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 8 5-3 5 3v6l-5 3-5-3zm10 0 5-3 5 3v6l-5 3-5-3M7 17v2l5 3 5-3v-2M2 8l5 3 5-3 5 3 5-3M7 11v6m10-6v6"/></g></g>
+  <text x="34" y="21" font-size="14" font-family="Segoe UI,Arial,sans-serif" fill="#eaf0ed">ECS</text>
+</svg>

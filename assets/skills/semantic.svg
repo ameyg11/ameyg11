@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="32" viewBox="0 0 151 32" role="img" aria-label="Semantic caching">
+  <title>Semantic caching</title>
+  <rect x=".5" y=".5" width="150" height="31" rx="7" fill="#1c252a" stroke="#354249"/>
+  <g transform="translate(9 7) scale(.75)"><g fill="none" stroke="#b0ccc0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 8 10-5 10 5-10 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></g></g>
+  <text x="34" y="21" font-size="14" font-family="Segoe UI,Arial,sans-serif" fill="#eaf0ed">Semantic caching</text>
+</svg>

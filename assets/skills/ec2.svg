@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="32" viewBox="0 0 70 32" role="img" aria-label="EC2">
+  <title>EC2</title>
+  <rect x=".5" y=".5" width="69" height="31" rx="7" fill="#1c252a" stroke="#354249"/>
+  <g transform="translate(9 7) scale(.75)"><g fill="none" stroke="#eac38e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M8 2v3m4-3v3m4-3v3M8 19v3m4-3v3m4-3v3M2 8h3m-3 4h3m-3 4h3m14-8h3m-3 4h3m-3 4h3"/></g></g>
+  <text x="34" y="21" font-size="14" font-family="Segoe UI,Arial,sans-serif" fill="#eaf0ed">EC2</text>
+</svg>
